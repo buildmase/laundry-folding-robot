@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+env/
+.venv/
+
+# ROS2
+install/
+log/
+build/
+.colcon/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CAD software temp files
+*.dwl
+*.dwl2
+*.bak
+*.tmp
+~$*
+*.autosave
+
+# Fusion 360
+*.f3d.lck
+
+# FreeCAD
+*.FCStd1
+*.FCBak
+
+# 3D printing temp
+*.gcode.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML/Data
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+datasets/
+checkpoints/
+wandb/
+
+# Logs
+*.log
+logs/
+
+# Secrets
+.env
+*.env.local
+secrets/
+
+# Large files (use Git LFS for these)
+*.bag
+*.mcap
+*.mp4
+*.avi
+*.mov
+
